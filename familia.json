@@ -1,0 +1,23 @@
+[
+    {
+        "idfamilia": "1",
+        "apellidos": "juarez lopez ",
+        "direccion": "zona 11",
+        "telefono": "4512-5689",
+        "correo": "famjl@gmail.com"
+    },
+    {
+        "idfamilia": "2",
+        "apellidos": "gonzalez arriga ",
+        "direccion": "zona 7",
+        "telefono": "5687-2356",
+        "correo": "famga@gmail.com"
+    },
+    {
+        "idfamilia": "3",
+        "apellidos": "pereira lux ",
+        "direccion": "zona 13",
+        "telefono": "4512-8975",
+        "correo": "fampl@gmail.com"
+    }
+]

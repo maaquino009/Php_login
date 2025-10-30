@@ -1,0 +1,50 @@
+[
+    {
+        "id": "1",
+        "nombre": "jorge",
+        "edad": "23",
+        "ciudad": "Guatemala",
+        "correo": "jorgito@gmail.com",
+        "idfamilia": "1"
+    },
+    {
+        "id": "2",
+        "nombre": "floridalma",
+        "edad": "21",
+        "ciudad": "Guatemala",
+        "correo": "flor@gmail.com",
+        "idfamilia": "1"
+    },
+    {
+        "id": "3",
+        "nombre": "marco",
+        "edad": "31",
+        "ciudad": "Guatemala",
+        "correo": "marko@gmail.com",
+        "idfamilia": "2"
+    },
+    {
+        "id": "4",
+        "nombre": "carolina",
+        "edad": "25",
+        "ciudad": "Guatemala",
+        "correo": "carol@gmail.com",
+        "idfamilia": "3"
+    },
+    {
+        "id": "6",
+        "nombre": "Carlos",
+        "edad": "12",
+        "ciudad": "Guatemala",
+        "correo": "carlito@gmail.com",
+        "idfamilia": "3"
+    },
+    {
+        "id": "8",
+        "nombre": "Juan",
+        "edad": "15",
+        "ciudad": "San Juan",
+        "correo": "juan@gmail.com",
+        "idfamilia": "2"
+    }
+]
